@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Опитування — FlowerStore</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Опитування покупців</h1>
+  <nav>
+    <a href="index.html">Каталог</a>
+    <a href="feedback.html">Зворотній звʼязок</a>
+    <a href="survey.html">Опитування</a>
+    <a href="login.html">Вхід</a>
+  </nav>
+</header>
+
+<main>
+
+<form>
+
+  <label>Ваш логін</label>
+  <input type="text" required>
+
+  <label>Email</label>
+  <input type="email" required>
+
+  <label>Коментар</label>
+  <textarea required placeholder="Ваші побажання..."></textarea>
+
+  <label>Улюблені квіти</label>
+  <select name="flowers">
+    <option value="none" selected>Оберіть варіант</option>
+    <option value="roses">Троянди</option>
+    <option value="tulips">Тюльпани</option>
+    <option value="orchid">Орхідеї</option>
+  </select>
+
+  <fieldset>
+    <legend>Для кого купуєте квіти?</legend>
+    <label><input type="radio" name="recipient" value="self"> Для себе</label>
+    <label><input type="radio" name="recipient" value="gift"> У подарунок</label>
+    <label><input type="radio" name="recipient" value="events"> Для події</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Що вам важливо?</legend>
+    <label><input type="checkbox" name="opt1"> Ціна</label>
+    <label><input type="checkbox" name="opt2"> Якість</label>
+    <label><input type="checkbox" name="opt3"> Аромат</label>
+  </fieldset>
+
+  <button type="submit">Надіслати</button>
+  <button type="reset">Очистити</button>
+
+</form>
+
+</main>
+
+<footer>© 2025 FlowerStore</footer>
+</body>
+</html>
